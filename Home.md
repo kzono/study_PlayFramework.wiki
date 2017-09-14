@@ -2,11 +2,10 @@ Welcome to the study_PlayFramework wiki!
 # Play Framework とは
 Scala 用 Web Application Framework の一つらしい。core な部分は Scala で書かれているらしい。
 
-# 参考URL
+
 
 ## Scala関連
 scala のビルドツールは sbt というらしい。scala の処理系をインストールするには、まず sbt をインストールして、sbt を使って処理系をインストールするものらしい。
- * [Linux への sbt のインストール](http://www.scala-sbt.org/0.13/docs/ja/Installing-sbt-on-Linux.html)
 ```
 $ sudo apt update
 $ sudo apt upgrade
@@ -19,3 +18,7 @@ kzono@kzono-VirtualBox:$ sbt sbtVersion
 [info] Set current project to study_playframework (in build file:/mnt/disk3/workArea/projects/study_PlayFramework/)
 [info] 1.0.1
 ```
+次に、sbtを使って、scala の処理系をインストールする。
+
+### 参考URL
+ * [Linux への sbt のインストール](http://www.scala-sbt.org/0.13/docs/ja/Installing-sbt-on-Linux.html)
