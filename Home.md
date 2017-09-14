@@ -12,3 +12,10 @@ $ sudo apt update
 $ sudo apt upgrade
 $ sudo apt install sbt
 ```
+install 後、sbt のバージョンを以下のコマンドで確認できる。
+```
+kzono@kzono-VirtualBox:$ sbt sbtVersion
+[warn] No sbt.version set in project/build.properties, base directory: /mnt/disk3/workArea/projects/study_PlayFramework
+[info] Set current project to study_playframework (in build file:/mnt/disk3/workArea/projects/study_PlayFramework/)
+[info] 1.0.1
+```
